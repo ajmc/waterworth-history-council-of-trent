@@ -1,5 +1,7 @@
 # J. Waterworth, The History of the Council of Trent (1848): a corrected text from four scans
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24762103.svg)](https://doi.org/10.5281/zenodo.24762103)
+
 The historical essays that J. Waterworth printed before his translation of the Canons and Decrees of the Council of Trent (London, 1848). Part First, in twelve chapters, tells how the Council came to be called, from Leo X and Luther to Paul III. Part Second gives the history of each of the twenty-five sessions: who was present, what was debated, and what was decided. It is a nineteenth-century Catholic history; its first chapter discusses the earlier histories of the Council by Fra Paolo Sarpi and Pallavicino.
 
 Prepared by Andrew McAlorum ([ORCID 0009-0001-0877-2043](https://orcid.org/0009-0001-0877-2043)) for [Way of Saints](https://wayofsaints.com).
@@ -70,7 +72,7 @@ Spelling, capitals and punctuation are the book's.
 
 ## How to cite
 
-Use "Cite this repository" on GitHub, or the DOI on the release's Zenodo page. Please cite the original book as
+Use "Cite this repository" on GitHub, or the DOI [10.5281/zenodo.24762103](https://doi.org/10.5281/zenodo.24762103), which always leads to the latest version (this first release, v0.1, is [10.5281/zenodo.24762104](https://doi.org/10.5281/zenodo.24762104)). Please cite the original book as
 well, as given under Source.
 
 ## Corrections
