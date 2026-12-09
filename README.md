@@ -16,8 +16,8 @@ you cannot easily search, quote, reuse or study their text.
 
 This repository gives the text itself, corrected and divided the way the book divides it, in two forms: a JSON
 file for software and a plain text file for reading. The edition, the scans and every step of the method are
-recorded below, so the text can be checked against the page and its limits are known. It is released under CC0,
-so anyone may use it for any purpose.
+recorded below, so the text can be checked against the page and its limits are known. It is released under CC BY 4.0, so anyone may use it
+for any purpose, with credit.
 
 **Other copies online.** In December 2026 no corrected text of Waterworth's history was found: not on Project Gutenberg or Wikisource. The transcriptions of Waterworth online give only his translation of the decrees.
 
@@ -81,5 +81,7 @@ Corrections are welcome as an issue or a pull request. Please give the chapter o
 
 ## Licence
 
-The book is in the public domain. This text is released under CC0 1.0 (see `LICENSE`): you may use it for any
-purpose without asking. A credit and a link to https://wayofsaints.com are welcome.
+The book is in the public domain.
+This text is released under CC BY 4.0 (see `LICENSE`): you may use it for any purpose, commercial use
+included, provided you credit Andrew McAlorum (citing the DOI) and say if you changed it. Versions released before
+December 2026 were CC0 1.0 and stay so.
